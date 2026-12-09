@@ -1,0 +1,66 @@
+# ---------- Visual Studio ----------
+# Per-user IDE state: caches, IntelliSense DBs, window layout (can be 100s of MB)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+
+# ---------- Build output ----------
+# NOTE: we ignore build FOLDERS, not "*.obj" - your 3D models are .obj files!
+x64/
+x86/
+Win32/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+build/
+out/
+
+# Compiler / linker artifacts (in case they land outside the folders above)
+*.exe
+*.dll
+*.lib
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.ipdb
+*.iobj
+*.pch
+*.log
+*.dt.d.json
+*.dt.module.json
+*.command
+
+# ---------- Visual Studio Copilot / AI caches ----------
+CopilotIndices/
+copilot-chat/
+
+# ---------- Microsoft Office temp/lock files ----------
+~$*
+*.tmp
+
+# ---------- OS junk ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- Other editors ----------
+.vscode/
+.idea/
