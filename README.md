@@ -6,7 +6,6 @@ A 3D OpenGL scene where you are as small as a mouse, walking around a giant picn
 
 **Student:** Istrate Oana Georgia Cristiana, group 30432/1
 **Subject:** Graphic Processing, Technical University of Cluj-Napoca, 2026-2027
-**Coordinating teacher:** Serban Nicolae Marinescu
 
 **Built with:** C++, OpenGL 4.1 core, GLFW, GLEW, GLM, tinyobjloader, stb_image. The scene was put together in Blender (and some models were taken from Roblox Studio).
 
