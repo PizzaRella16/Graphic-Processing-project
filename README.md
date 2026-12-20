@@ -1,6 +1,6 @@
 # Picnic in Giant World 🧺
 
-![Picnic in giant world](docs/images/cover.jpg)
+![Picnic in giant world](images/cover.jpg)
 
 A 3D OpenGL scene where you are as small as a mouse, walking around a giant picnic blanket full of food, candles and a gingerbread house.
 
@@ -16,7 +16,7 @@ A 3D OpenGL scene where you are as small as a mouse, walking around a giant picn
 
 The whole world is a picnic blanket. You can walk anywhere on it, climb on top of the food, and fly above it, but you cannot leave it.
 
-![The scene from above](docs/images/scene_top.jpg)
+![The scene from above](images/scene_top.jpg)
 
 - **The ground:** biscuits and a picnic cover, with collision at the edges.
 - **The gingerbread house:** rotated 45°, with a door that opens so you can walk inside.
@@ -28,7 +28,7 @@ The whole world is a picnic blanket. You can walk anywhere on it, climb on top o
 
 | The house | Inside the house |
 |---|---|
-| ![House](docs/images/house.jpg) | ![House interior](docs/images/house_interior.jpg) |
+| ![House](images/house.jpg) | ![House interior](images/house_interior.jpg) |
 
 ## Features
 
@@ -44,15 +44,15 @@ The whole world is a picnic blanket. You can walk anywhere on it, climb on top o
 
 | Pouring coffee | The gummy bear |
 |---|---|
-| ![Coffee](docs/images/coffee.jpg) | ![Gummy bear](docs/images/gummy_bear.jpg) |
+| ![Coffee](images/coffee.jpg) | ![Gummy bear](images/gummy_bear.jpg) |
 
 | Night with candles | Flashlight |
 |---|---|
-| ![Night](docs/images/night_candles.jpg) | ![Flashlight](docs/images/flashlight.jpg) |
+| ![Night](images/night_candles.jpg) | ![Flashlight](images/flashlight.jpg) |
 
 | Fog and rain | Wireframe |
 |---|---|
-| ![Fog and rain](docs/images/fog_rain.jpg) | ![Wireframe](docs/images/wireframe.jpg) |
+| ![Fog and rain](images/fog_rain.jpg) | ![Wireframe](images/wireframe.jpg) |
 
 ## Project structure
 
