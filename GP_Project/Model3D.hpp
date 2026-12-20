@@ -9,6 +9,8 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <map>
+#include <algorithm>
 
 namespace gps {
 
@@ -37,6 +39,11 @@ namespace gps {
 
 		// Reads the pixel data from an image file and loads it into the video memory
 		GLuint ReadTextureFromFile(const char* file_name);
+
+		// Builds a 1x1 texture of one colour (used when the .mtl has no map_Kd / map_Ks)
+		gps::Texture CreateColorTexture(glm::vec3 color, std::string type);
+
+		bool HasTextureOfType(const std::vector<gps::Texture>& textures, const std::string& type);
     };
 }
 

@@ -13,7 +13,7 @@ uniform mat4 projection;
 void main()
 {
     fTexCoords = vTexCoords;
-    // Remove translation from the view matrix so the sky stays centered on the camera
+    // remove the translation from the view matrix, so the sky always stays around the camera
     mat4 viewNoTranslation = mat4(mat3(view));
     gl_Position = projection * viewNoTranslation * model * vec4(vPosition, 1.0);
 }

@@ -1,0 +1,57 @@
+# Blender 4.5.2 LTS MTL File: 'ground.blend'
+# www.blender.org
+
+newmtl Part11Mtl
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.046719 0.046719 0.046719
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Part11_diff.png
+map_d Part11_diff.png
+map_Bump Part11_nmap.png
+
+newmtl Part16Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.022848 0.022848 0.022848
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Part16_diff.png
+map_Ns Part16_spec.png
+map_d Part16_diff.png
+map_Bump Part16_nmap.png
+
+newmtl Part1Mtl.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.036886 0.036886 0.036886
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Part1_diff.png
+map_Ns Part1_spec.png
+map_d Part1_diff.png
+map_Bump Part1_nmap.png
+
+newmtl Part2Mtl
+Ka 1.000000 1.000000 1.000000
+Ks 0.014719 0.014719 0.014719
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Part1_diff.png
+map_Ns Part1_spec.png
+map_d Part1_diff.png
+map_Bump Part1_nmap.png
+
+newmtl Union1Mtl.003
+Ka 1.000000 1.000000 1.000000
+Ks 0.016736 0.016736 0.016736
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Part1_diff.png
+map_Ns Part1_spec.png
+map_d Part1_diff.png
+map_Bump Part1_nmap.png
